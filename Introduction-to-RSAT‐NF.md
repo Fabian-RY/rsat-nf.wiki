@@ -7,8 +7,11 @@ The pipeline uses available docker/singularity containers to allow for reproduci
 # Use example
 
 1.- Download the example input data from this repository, or use your own generated data.
+
 2.- Generate a samplesheet to select the input data
+
 3.- Generate a config file to configurate nextflow run. RSAT has some specific requirements when using singularity, which is already prepared in the the example config file. Use it as template to customize it to your needs
+
 4.- Run!
 
 ## 1.- Downloading the data
