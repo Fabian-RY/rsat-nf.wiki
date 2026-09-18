@@ -27,7 +27,32 @@ In config, results variable indicates where the folder to save the generated dat
 
 ## 2.- Generate a module samplesheet
 
-When providing pregenerated modules, a samplesheet for them must be generated: an example is privided in the example folder fp
+When providing pregenerated modules, a samplesheet for them must be generated: an example is privided in the example folder:
+
+Modules contains a list of genes for each sample for the analysis, at one gene per line:
+
+```
+PRUPE_8G002900
+PRUPE_8G005100
+PRUPE_8G024000
+PRUPE_8G024500
+PRUPE_8G031200
+PRUPE_8G038700
+PRUPE_8G053300
+PRUPE_8G065400
+PRUPE_8G067800
+```
+
+Each sample should have its own module list indicated in the samplesheet.csv file, with headers "id" and "module".
+
+```
+id,module
+M11,examples/modules/M11.txt
+M12,examples/modules/M12.txt
+M13,examples/modules/M13.txt
+M14,examples/modules/M14.txt
+```
+Then, variable "modules" in nextflow.config should point to this samplesheet.csv file.
 
 ## 3.- Generating or updating the config file
 
