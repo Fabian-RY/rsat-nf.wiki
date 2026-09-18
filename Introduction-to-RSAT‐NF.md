@@ -21,7 +21,7 @@ This repository holds some data generated to be used as an example:
 - Pregenerated modules
 - Default values for analysis in config file
 
-The reference sequence of the interested organisms, must be downloaded externally. This project is tested using _Prunus Prunica_ reference genome from ensembl: It can be downloaded from https://ftp.ensemblgenomes.ebi.ac.uk/pub/plants/release-62/fasta/prunus_persica/cdna/Prunus_persica.Prunus_persica_NCBIv2.cdna.all.fa.gz . The sequence and gtf file The pipeline offers a way to automatically download and (re)use 
+The reference sequence of the interested organisms, must be downloaded externally. This project is tested using _Prunus Prunica_ reference genome from ensembl: It can be downloaded from https://ftp.ensemblgenomes.ebi.ac.uk/pub/plants/release-62/fasta/prunus_persica/cdna/Prunus_persica.Prunus_persica_NCBIv2.cdna.all.fa.gz . The sequence and gtf file must both be downloaded and set in the config. The pipeline offers a way to automatically download and (re)use reference genome by setting the "download genome" variable to true
 
 In config, results variable indicates where the folder to save the generated data.
 
