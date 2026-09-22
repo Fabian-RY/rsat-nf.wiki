@@ -21,7 +21,12 @@ This repository holds some data generated to be used as an example:
 - Pregenerated modules
 - Default values for analysis in config file
 
-The reference sequence of the interested organisms, must be downloaded externally. This project is tested using _Prunus Prunica_ reference genome from ensembl: It can be downloaded from https://ftp.ensemblgenomes.ebi.ac.uk/pub/plants/release-62/fasta/prunus_persica/cdna/Prunus_persica.Prunus_persica_NCBIv2.cdna.all.fa.gz . The sequence and gtf file must both be downloaded and set in the config. The pipeline offers a way to automatically download and (re)use reference genome by setting the "download genome" variable to true
+Beyond that, some data must be downloaded and provided by the user:  The reference sequence of the interested organisms must be downloaded, and there are two ways to to that:
+
+- By turning to "true" the download_genome variable in config. This also requires to the "server" and "organism" variable, to indicate which one to download and from where to download. This is the recommended way to download genoms, as RSAT handles the file location. Any RSAT server can be used to download sequences, and previously downloaded organisms are compatible with the nf-pipeline, as download only need to be executed once.
+
+- By using external files predownloaded. For example, by downloading the relevant files from ensemble (DNA sequence, GTF, etc). Once downloaded, sequence and gtf files must both be set in the config. This is only stated to be used with organism not supported by any RSAT server. For any organisms already available.
+
 
 In config, results variable indicates where the folder to save the generated data.
 
